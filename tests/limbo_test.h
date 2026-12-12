@@ -12,7 +12,9 @@
 #ifndef LIMBO_TEST_H
 #define LIMBO_TEST_H
 
+#ifndef LIMBOAI_MODULE
 #define LIMBOAI_MODULE
+#endif
 
 #include "core/object/ref_counted.h"
 #include "tests/test_macros.h"
