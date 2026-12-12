@@ -24,6 +24,7 @@
 #include "core/input/input_event.h"
 #include "core/object/script_language.h"
 #include "core/os/os.h"
+#include "core/version.h"
 
 #ifdef TOOLS_ENABLED
 #include "editor/editor_node.h"
@@ -430,9 +431,11 @@ String LimboUtility::get_property_hint_text(PropertyHint p_hint) const {
 		case PROPERTY_HINT_FILE_PATH: {
 			return "FILE_PATH";
 		}
+#if !defined(LIMBOAI_MODULE) || GODOT_VERSION_MINOR < 7
 		case PROPERTY_HINT_AUDIO_BUS: {
 			return "AUDIO_BUS";
 		}
+#endif
 		case PROPERTY_HINT_MAX: {
 			return "MAX";
 		}
