@@ -1965,8 +1965,8 @@ void LimboAIEditorPlugin::_notification(int p_notification) {
 				limbo_ai_dock = memnew(EditorDock);
 				limbo_ai_dock->set_title("LimboAI");
 				limbo_ai_dock->set_dock_icon(LimboUtility::get_singleton()->get_task_icon("LimboAI"));
-				limbo_ai_dock->set_default_slot(EditorDock::DOCK_SLOT_MAIN_SCREEN);
-				limbo_ai_dock->set_available_layouts(EditorDock::DOCK_LAYOUT_MAIN_SCREEN | EditorDock::DOCK_LAYOUT_FLOATING);
+				limbo_ai_dock->set_default_slot(EditorDock::DOCK_SLOT_BOTTOM);
+				limbo_ai_dock->set_available_layouts(EditorDock::DOCK_LAYOUT_HORIZONTAL | EditorDock::DOCK_LAYOUT_FLOATING);
 				limbo_ai_dock->set_custom_minimum_size(Size2(800, 600) * EDSCALE);
 				limbo_ai_dock->add_child(limbo_ai_editor);
 				add_dock(limbo_ai_dock);
